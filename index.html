@@ -83,7 +83,7 @@ nav.scrolled::after{opacity:1}
 
 /* ── HERO ── */
 #hero{
-  position:relative;width:100%;height:100vh;
+  position:relative;width:100%;min-height:100vh;padding-top:110px;
   display:flex;flex-direction:column;justify-content:flex-end;
   overflow:hidden;
 }
@@ -134,7 +134,7 @@ nav.scrolled::after{opacity:1}
 .hero-h1 .line:nth-child(1) span{animation-delay:.15s}
 .hero-h1 .line:nth-child(2) span{animation-delay:.28s;font-style:italic;color:rgba(240,236,227,.5)}
 .hero-meta{
-  display:flex;justify-content:space-between;align-items:flex-end;
+  display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;
   margin-top:36px;padding-top:24px;border-top:1px solid var(--line);
   opacity:0;animation:fadeUp .7s .8s forwards;
 }
@@ -386,13 +386,6 @@ nav.scrolled::after{opacity:1}
   transition:background .2s;
 }
 .ctile:hover{background:#111009}
-.ctile-mark{
-  width:34px;height:34px;border-radius:50%;
-  border:1px solid rgba(240,236,227,.1);
-  display:flex;align-items:center;justify-content:center;
-  font-family:var(--serif);font-size:15px;font-style:italic;
-  color:rgba(240,236,227,.35);
-}
 .ctile-name{font-family:var(--serif);font-size:clamp(19px,1.7vw,24px);font-weight:400;color:rgba(240,236,227,.8);line-height:1.15}
 .ctile:hover .ctile-name{color:var(--white)}
 .ctile-sub{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
@@ -570,13 +563,69 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
   .reveal,.ji,.cta-q,.cta-sub,.cta-row{opacity:1!important;transform:none!important}
 }
 
+/* ── SALES ELEMENTS ── */
+.nav-cta{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;color:var(--black);background:var(--white);border-radius:999px;padding:10px 18px;display:inline-flex;align-items:center;gap:9px;transition:background .2s}
+.nav-cta::before{content:'';width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.2)}
+.nav-cta:hover{background:#dcd7cc}
+.hero-ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero-proof{display:grid;grid-template-columns:repeat(4,auto);gap:34px;text-align:left}
+.hp-n{font-family:var(--serif);font-weight:300;font-size:clamp(30px,3vw,44px);line-height:1;color:var(--white)}
+.hp-l{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-top:8px;max-width:13ch;line-height:1.5}
+.mid-cta{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:48px;padding:32px 0 0;border-top:1px solid var(--line)}
+.mid-cta h3{font-family:var(--serif);font-weight:300;font-size:clamp(24px,2.6vw,38px);line-height:1.1;color:var(--white)}
+.mid-cta h3 em{color:var(--dim)}
+#results .mid-cta{border-top-color:#c8c4bc}
+#results .mid-cta h3{color:#080807}
+#results .mid-cta h3 em{color:#69645b}
+#results .mid-cta .ca.pri{background:#080807;color:#f0ece3;border-color:#080807}
+#results .mid-cta .ca.pri:hover{background:#2a2825}
+/* logos in the client wall */
+.ctile-mark{height:46px;display:flex;align-items:center;gap:12px}
+.ctile-mark img.logo{height:var(--h,32px);width:auto;max-width:100%;object-fit:contain;filter:brightness(0) invert(1);opacity:.78;transition:opacity .2s}
+.ctile:hover .ctile-mark img.logo{opacity:1}
+.ctile-mark img.ava{width:42px;height:42px;border-radius:50%;object-fit:cover;filter:grayscale(.7);opacity:.9;transition:filter .3s,opacity .3s}
+.ctile:hover .ctile-mark img.ava{filter:none;opacity:1}
+.ctile-mark .mono{width:42px;height:42px;border-radius:50%;border:1px solid rgba(240,236,227,.2);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-style:italic;font-size:19px;color:rgba(240,236,227,.6);flex-shrink:0}
+.ctile-mark .ctile-name{font-size:clamp(17px,1.4vw,21px)}
+.clients-sub{font-size:15px;line-height:1.7;color:var(--dim);max-width:520px;margin:-36px 0 48px}
+/* services */
+#services{padding:120px 5vw;border-top:1px solid var(--line)}
+.svc-top{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:48px}
+.svc-top h2{font-family:var(--serif);font-weight:300;font-size:clamp(32px,4.5vw,64px);line-height:1;color:var(--white)}
+.svc-top h2 em{font-style:italic;color:var(--dim)}
+.svc-top p{font-size:15px;line-height:1.7;color:var(--dim);max-width:420px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.svc{background:var(--black);padding:34px 30px 30px;display:flex;flex-direction:column;gap:12px;transition:background .2s}
+.svc:hover{background:#111009}
+.svc-n{font-family:var(--mono);font-size:10px;letter-spacing:.2em;color:var(--dim)}
+.svc-t{font-family:var(--serif);font-weight:400;font-size:clamp(22px,2vw,28px);line-height:1.1;color:var(--white)}
+.svc-d{font-size:14px;line-height:1.7;color:var(--dim);flex:1}
+.svc-p{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--white);opacity:.8;padding-top:14px;border-top:1px solid var(--line);margin-top:6px}
+.svc-p::before{content:'✓  ';color:#4ade80}
+/* cta steps */
+.cta-steps{display:flex;gap:28px;flex-wrap:wrap;margin-top:34px;max-width:900px;opacity:0;transition:opacity 1s .5s}
+.cta-steps.on{opacity:1}
+.cta-step{font-size:13.5px;line-height:1.6;color:var(--dim);flex:1;min-width:200px}
+.cta-step b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.2em;font-weight:400;color:var(--white);margin-bottom:6px}
+/* floating WhatsApp */
+#wa-float{position:fixed;right:20px;bottom:20px;z-index:700;display:flex;align-items:center;gap:10px;background:#25d366;color:#052e16;text-decoration:none;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:12px 18px 12px 14px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.45);opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s}
+#wa-float.show{opacity:1;transform:none;pointer-events:auto}
+#wa-float svg{width:22px;height:22px;fill:#052e16}
+#wa-float:hover{background:#2ee66f}
+
 /* ── RESPONSIVE ── */
 @media(max-width:900px){
   .nav-avail,.nav-links{display:none}
   .nav-burger{display:block}
+  .nav-cta{display:none}
+  .hero-proof{grid-template-columns:repeat(2,auto);gap:22px 34px}
+  .svc-grid{grid-template-columns:1fr}
+  .clients-sub{margin:-28px 0 36px}
+  #wa-float span{display:none}
+  #wa-float{padding:14px}
   .words-grid{grid-template-columns:1fr}
   .hero-eyebrow{letter-spacing:.2em}
-  #hero{height:100svh}
+  #hero{min-height:100svh}
   .hero-h1{font-size:clamp(56px,14vw,120px)}
   .hero-meta{flex-direction:column;align-items:flex-start;gap:24px}
   .projects-grid{grid-template-columns:1fr}
@@ -587,6 +636,7 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
   .lb-cblock{border-right:none;border-bottom:1px solid var(--line)}
   .rg,.rg2{grid-template-columns:1fr}
   .cwall{grid-template-columns:repeat(2,1fr)}
+  .cwall .ctile:last-child:nth-child(odd){grid-column:span 2}
   .journey-layout{grid-template-columns:1fr;gap:48px}
   .journey-left h2{position:static;margin-bottom:40px}
   .psteps{grid-template-columns:repeat(2,1fr)}
@@ -600,28 +650,30 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
 
 <div id="dot"></div>
 <div id="ring"></div>
+<a id="wa-float" href="https://wa.me/917850044915?text=Hi%20Nihal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20book%20a%20call%20about%20a%20video%20project." target="_blank" rel="noopener" aria-label="Book a call on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Book a call</span></a>
 <div class="copy-toast" id="toast">Copied to clipboard</div>
 
 <!-- NAV -->
 <nav id="nav">
   <a href="#hero" class="nav-logo">Nihal Pareek</a>
   <ul class="nav-links">
-    <li><a href="#work">Work</a></li>
     <li><a href="#results">Results</a></li>
+    <li><a href="#work">Work</a></li>
+    <li><a href="#services">Services</a></li>
     <li><a href="#clients">Clients</a></li>
     <li><a href="#journey">Journey</a></li>
-    <li><a href="#cta">Contact</a></li>
   </ul>
   <div class="nav-r">
-    <div class="nav-avail">Available for work</div>
+    <a class="nav-cta" href="https://wa.me/917850044915?text=Hi%20Nihal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20book%20a%20call%20about%20a%20video%20project." target="_blank" rel="noopener">Book a call</a>
     <button class="nav-burger" id="burger" aria-expanded="false" aria-controls="mmenu">Menu</button>
   </div>
 </nav>
 
 <div id="mmenu" role="dialog" aria-label="Menu">
   <button class="nav-burger mm-close" id="mmclose">Close</button>
-  <a href="#work">Work</a>
   <a href="#results">Results</a>
+  <a href="#work">Work</a>
+  <a href="#services">Services</a>
   <a href="#clients">Clients</a>
   <a href="#journey">Journey</a>
   <a href="#cta"><em>Contact</em></a>
@@ -645,13 +697,87 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
       <span class="line"><span>Pareek.</span></span>
     </h1>
     <div class="hero-meta">
-      <p class="hero-desc">
-        I don't just cut footage.<br>
-        I <strong>engineer attention</strong>, build audience psychology into every frame,
-        and turn content into <strong>measurable outcomes.</strong>
-      </p>
-      <div class="hero-scroll-hint">scroll</div>
+      <div>
+        <p class="hero-desc">
+          I don't just cut footage.<br>
+          I <strong>engineer attention</strong>, build audience psychology into every frame,
+          and turn content into <strong>measurable outcomes.</strong>
+        </p>
+        <div class="hero-ctas">
+          <a class="ca pri" href="https://wa.me/917850044915?text=Hi%20Nihal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20book%20a%20call%20about%20a%20video%20project." target="_blank" rel="noopener">Book a call ↗</a>
+          <a class="ca" href="#results">See the results ↓</a>
+        </div>
+      </div>
+      <div class="hero-proof">
+        <div><div class="hp-n">2.3M</div><div class="hp-l">Peak views on one reel</div></div>
+        <div><div class="hp-n">5–10×</div><div class="hp-l">View growth on podcast reels</div></div>
+        <div><div class="hp-n">15</div><div class="hp-l">Brands &amp; creators served</div></div>
+        <div><div class="hp-n">7 yrs</div><div class="hp-l">Editing since 2019</div></div>
+      </div>
     </div>
+  </div>
+</section>
+
+<!-- ══ CLIENTS ══ -->
+<section id="clients">
+  <div class="lbl" data-n="—">Clients</div>
+  <h2 class="clients-hl reveal">Trusted by brands <em>&amp; creators.</em></h2>
+  <p class="clients-sub reveal">From household Indian brands to creators with hundreds of thousands of subscribers.</p>
+  <div class="cwall reveal">
+    <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/flipkart.png" alt="Flipkart" style="--h:30px" loading="lazy"></div><div class="ctile-sub">E-Commerce</div></div>
+    <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/bombay-shaving-co.png" alt="Bombay Shaving Co." style="--h:44px" loading="lazy"></div><div class="ctile-sub">Grooming · D2C</div></div>
+    <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/sugar.png" alt="SUGAR Cosmetics" style="--h:30px" loading="lazy"></div><div class="ctile-sub">Beauty · Vineeta Singh</div></div>
+    <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/go-zero.png" alt="Go Zero" style="--h:26px" loading="lazy"></div><div class="ctile-sub">Ice Creams · Kiran Shah</div></div>
+    <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/kodekloud.svg" alt="KodeKloud" style="--h:34px" loading="lazy"></div><div class="ctile-sub">Tech Education</div></div>
+    <div class="ctile"><div class="ctile-mark"><img class="ava" src="logos/tharun-speaks.jpg" alt="" loading="lazy"><div class="ctile-name">Tharun Speaks</div></div><div class="ctile-sub">Podcast · Creator</div></div>
+    <div class="ctile"><div class="ctile-mark"><img class="ava" src="logos/craylyf-rohit.jpg" alt="" loading="lazy"><div class="ctile-name">Craylyf Rohit</div></div><div class="ctile-sub">YouTube · Delhi</div></div>
+    <div class="ctile"><div class="ctile-mark"><img class="ava" src="logos/lolzzz-gaming.jpg" alt="" loading="lazy"><div class="ctile-name">Lolzzz Gaming</div></div><div class="ctile-sub">Gaming · Creator</div></div>
+    <div class="ctile"><div class="ctile-mark"><span class="mono">3</span><div class="ctile-name">Third Network</div></div><div class="ctile-sub">Media Network</div></div>
+    <div class="ctile"><div class="ctile-mark"><span class="mono">M</span><div class="ctile-name">Mike Rashid</div></div><div class="ctile-sub">Fitness · Creator</div></div>
+    <div class="ctile"><div class="ctile-mark"><span class="mono">Z</span><div class="ctile-name">Zoufry</div></div><div class="ctile-sub">Creator</div></div>
+    <div class="ctile"><div class="ctile-mark"><span class="mono">S</span><div class="ctile-name">Solicited Advice</div></div><div class="ctile-sub">Podcast</div></div>
+    <div class="ctile"><div class="ctile-mark"><span class="mono">C</span><div class="ctile-name">Christopher Thompson</div></div><div class="ctile-sub">Creator · Coach</div></div>
+    <div class="ctile"><div class="ctile-mark"><span class="mono">A</span><div class="ctile-name">Ashley Ratau</div></div><div class="ctile-sub">Creator</div></div>
+    <div class="ctile"><div class="ctile-mark"><span class="mono">L</span><div class="ctile-name">Lasse</div></div><div class="ctile-sub">Creator</div></div>
+  </div>
+</section>
+
+<!-- ══ RESULTS ══ -->
+<section id="results">
+  <div class="lbl" data-n="—">Results</div>
+  <h2 class="res-hl reveal">Editing is only valuable<br><em>if it moves numbers.</em></h2>
+
+  <div class="rg reveal">
+    <div class="rc">
+      <div class="rc-cl">Podcast Teaser Reels</div>
+      <div class="rc-t">From 10–20K to<br>100K average views</div>
+      <div class="rc-ns">
+        <div><div class="rc-n-l">Before</div><div class="rc-n-v">15K</div><div class="rc-n-d">avg per clip</div></div>
+        <div><div class="rc-n-l">After</div><div class="rc-n-v">100K+</div><div class="rc-n-d up">5–10× growth</div></div>
+      </div>
+      <div class="bar-r"><span class="bar-rl">Before</span><div class="bar-t"><div class="bar-f" style="--w:.13"></div></div></div>
+      <div class="bar-r"><span class="bar-rl">After</span><div class="bar-t"><div class="bar-f" style="--w:1"></div></div></div>
+      <div class="rc-vid"><div class="yt t" data-id="unT_lXKcY7E" role="button" tabindex="0" aria-label="Play video"><img src="https://i.ytimg.com/vi/unT_lXKcY7E/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/unT_lXKcY7E/hqdefault.jpg'" alt="" loading="lazy"><span class="yt-play"></span></div></div>
+      <div class="rc-story">Teaser reels averaging 10–20K. Content was good — editing wasn't engineered for the platform. Rebuilt hooks, introduced pattern interrupts every 3–4 seconds. Average hit 100K.</div>
+      <div class="rc-tags"><span class="rc-tag">Hook Engineering</span><span class="rc-tag">Short-form</span><span class="rc-tag">Algorithm</span></div>
+    </div>
+    <div class="rc">
+      <div class="rc-cl">Brainstormed Reel System</div>
+      <div class="rc-t">2.3M. 600K. 580K.<br>Back to back.</div>
+      <div class="rc-ns">
+        <div><div class="rc-n-l">Avg Before</div><div class="rc-n-v">25K</div></div>
+        <div><div class="rc-n-l">Avg After</div><div class="rc-n-v">65K</div><div class="rc-n-d up">peak: 2.3M</div></div>
+      </div>
+      <div class="bar-r"><span class="bar-rl">Before</span><div class="bar-t"><div class="bar-f" style="--w:.11"></div></div></div>
+      <div class="bar-r"><span class="bar-rl">After</span><div class="bar-t"><div class="bar-f" style="--w:1"></div></div></div>
+      <div class="rc-vid"><div class="yt t" data-id="qnPfnDqH-yY" role="button" tabindex="0" aria-label="Play video"><img src="https://i.ytimg.com/vi/qnPfnDqH-yY/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qnPfnDqH-yY/hqdefault.jpg'" alt="" loading="lazy"><span class="yt-play"></span></div></div>
+      <div class="rc-story">Built a full brainstorming and experimentation system. Moved avg from 25K to 65K. Then: 2.3M, 600K, 580K, 312K, 200K, 200K consecutively. System, not luck.</div>
+      <div class="rc-tags"><span class="rc-tag">Content Strategy</span><span class="rc-tag">Viral Systems</span></div>
+    </div>
+  </div>
+  <div class="mid-cta reveal">
+    <h3>Want numbers like these <em>on your channel?</em></h3>
+    <a class="ca pri" href="https://wa.me/917850044915?text=Hi%20Nihal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20book%20a%20call%20about%20a%20video%20project." target="_blank" rel="noopener">Book a call ↗</a>
   </div>
 </section>
 
@@ -744,6 +870,45 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
     </div>
 
   </div>
+  <div class="mid-cta reveal">
+    <h3>Like what you see? <em>Let's talk about yours.</em></h3>
+    <a class="ca pri" href="https://wa.me/917850044915?text=Hi%20Nihal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20book%20a%20call%20about%20a%20video%20project." target="_blank" rel="noopener">Book a call ↗</a>
+  </div>
+</section>
+
+<!-- ══ SERVICES ══ -->
+<section id="services">
+  <div class="lbl" data-n="—">Services</div>
+  <div class="svc-top reveal">
+    <h2>What I can do <em>for you.</em></h2>
+    <p>For brands, D2C companies, podcasts and creators who want videos that get watched, shared and acted on.</p>
+  </div>
+  <div class="svc-grid reveal">
+    <div class="svc"><div class="svc-n">01</div><div class="svc-t">Short-form reels & Shorts</div><div class="svc-d">Hooks in the first second, pattern interrupts every few seconds and captions built for silent scrolling.</div><div class="svc-p">Reels: 25K → 65K avg, 2.3M peak</div></div>
+    <div class="svc"><div class="svc-n">02</div><div class="svc-t">Podcast clips & teasers</div><div class="svc-d">I find the moments worth sharing inside long conversations and cut them so they travel.</div><div class="svc-p">Teasers: 15K → 100K+ avg</div></div>
+    <div class="svc"><div class="svc-n">03</div><div class="svc-t">YouTube long-form</div><div class="svc-d">Restructured openings, tighter pacing and real story tension that keep people watching to the end.</div><div class="svc-p">YouTube editor for Craylyf Rohit</div></div>
+    <div class="svc"><div class="svc-n">04</div><div class="svc-t">Brand films & launches</div><div class="svc-d">Ad creatives and launch edits that look as premium as the brand wants to feel.</div><div class="svc-p">Bombay Shaving Co. · SUGAR · Flipkart</div></div>
+    <div class="svc"><div class="svc-n">05</div><div class="svc-t">Motion graphics & logo animation</div><div class="svc-d">Logo reveals, kinetic type and 3D motion, from years working as an animator and 3D designer.</div><div class="svc-p">3D designer &amp; animator background</div></div>
+    <div class="svc"><div class="svc-n">06</div><div class="svc-t">Content strategy & creative direction</div><div class="svc-d">Ideation and testing systems, so every video has a clear goal before the edit even starts.</div><div class="svc-p">Ex-Creative Director, US creator company</div></div>
+  </div>
+  <div class="mid-cta reveal">
+    <h3>Not sure what you need? <em>Tell me about your channel.</em></h3>
+    <a class="ca pri" href="https://wa.me/917850044915?text=Hi%20Nihal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20book%20a%20call%20about%20a%20video%20project." target="_blank" rel="noopener">Message me on WhatsApp ↗</a>
+  </div>
+</section>
+
+<!-- ══ PROCESS ══ -->
+<section id="process">
+  <div class="lbl" style="color:#69645b" data-n="—">Process</div>
+  <div class="proc-hl reveal">How I <em>work.</em></div>
+  <div class="psteps reveal">
+    <div class="ps"><span class="ps-n">01</span><div class="ps-t">Understand the goal.</div><div class="ps-d">What does success look like? A view? A sale? A subscriber? A feeling?</div></div>
+    <div class="ps"><span class="ps-n">02</span><div class="ps-t">Find the audience.</div><div class="ps-d">Who's watching? What do they believe? What do they need to feel to act?</div></div>
+    <div class="ps"><span class="ps-n">03</span><div class="ps-t">Build the hook.</div><div class="ps-d">First 3 seconds. Open loops, pattern interrupts, curiosity gaps. Engineered, not felt.</div></div>
+    <div class="ps"><span class="ps-n">04</span><div class="ps-t">Engineer retention.</div><div class="ps-d">Every cut is a decision. Every silence is intentional. Pacing is calculated.</div></div>
+    <div class="ps"><span class="ps-n">05</span><div class="ps-t">Iterate using data.</div><div class="ps-d">Read the retention graphs. Find drop-off points. Fix them. Never stop.</div></div>
+    <div class="ps"><span class="ps-n">06</span><div class="ps-t">Measure outcomes.</div><div class="ps-d">Work is finished when the result is confirmed. That's the real brief.</div></div>
+  </div>
 </section>
 
 <!-- ══ LIGHTBOX ══ -->
@@ -754,64 +919,6 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
   </div>
   <div class="lb-body" id="lb-body"></div>
 </div>
-
-<!-- ══ RESULTS ══ -->
-<section id="results">
-  <div class="lbl" data-n="—">Results</div>
-  <h2 class="res-hl reveal">Editing is only valuable<br><em>if it moves numbers.</em></h2>
-
-  <div class="rg reveal">
-    <div class="rc">
-      <div class="rc-cl">Podcast Teaser Reels</div>
-      <div class="rc-t">From 10–20K to<br>100K average views</div>
-      <div class="rc-ns">
-        <div><div class="rc-n-l">Before</div><div class="rc-n-v">15K</div><div class="rc-n-d">avg per clip</div></div>
-        <div><div class="rc-n-l">After</div><div class="rc-n-v">100K+</div><div class="rc-n-d up">5–10× growth</div></div>
-      </div>
-      <div class="bar-r"><span class="bar-rl">Before</span><div class="bar-t"><div class="bar-f" style="--w:.13"></div></div></div>
-      <div class="bar-r"><span class="bar-rl">After</span><div class="bar-t"><div class="bar-f" style="--w:1"></div></div></div>
-      <div class="rc-vid"><div class="yt t" data-id="unT_lXKcY7E" role="button" tabindex="0" aria-label="Play video"><img src="https://i.ytimg.com/vi/unT_lXKcY7E/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/unT_lXKcY7E/hqdefault.jpg'" alt="" loading="lazy"><span class="yt-play"></span></div></div>
-      <div class="rc-story">Teaser reels averaging 10–20K. Content was good — editing wasn't engineered for the platform. Rebuilt hooks, introduced pattern interrupts every 3–4 seconds. Average hit 100K.</div>
-      <div class="rc-tags"><span class="rc-tag">Hook Engineering</span><span class="rc-tag">Short-form</span><span class="rc-tag">Algorithm</span></div>
-    </div>
-    <div class="rc">
-      <div class="rc-cl">Brainstormed Reel System</div>
-      <div class="rc-t">2.3M. 600K. 580K.<br>Back to back.</div>
-      <div class="rc-ns">
-        <div><div class="rc-n-l">Avg Before</div><div class="rc-n-v">25K</div></div>
-        <div><div class="rc-n-l">Avg After</div><div class="rc-n-v">65K</div><div class="rc-n-d up">peak: 2.3M</div></div>
-      </div>
-      <div class="bar-r"><span class="bar-rl">Before</span><div class="bar-t"><div class="bar-f" style="--w:.11"></div></div></div>
-      <div class="bar-r"><span class="bar-rl">After</span><div class="bar-t"><div class="bar-f" style="--w:1"></div></div></div>
-      <div class="rc-vid"><div class="yt t" data-id="qnPfnDqH-yY" role="button" tabindex="0" aria-label="Play video"><img src="https://i.ytimg.com/vi/qnPfnDqH-yY/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/qnPfnDqH-yY/hqdefault.jpg'" alt="" loading="lazy"><span class="yt-play"></span></div></div>
-      <div class="rc-story">Built a full brainstorming and experimentation system. Moved avg from 25K to 65K. Then: 2.3M, 600K, 580K, 312K, 200K, 200K consecutively. System, not luck.</div>
-      <div class="rc-tags"><span class="rc-tag">Content Strategy</span><span class="rc-tag">Viral Systems</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ══ CLIENTS ══ -->
-<section id="clients">
-  <div class="lbl" data-n="—">Clients</div>
-  <h2 class="clients-hl reveal">People I have <em>worked with.</em></h2>
-  <div class="cwall reveal">
-    <div class="ctile"><div class="ctile-name">Flipkart</div><div class="ctile-sub">E-Commerce</div></div>
-    <div class="ctile"><div class="ctile-name">Bombay Shaving Co.</div><div class="ctile-sub">Grooming · D2C</div></div>
-    <div class="ctile"><div class="ctile-name">SUGAR Cosmetics</div><div class="ctile-sub">Beauty · Vineeta Singh</div></div>
-    <div class="ctile"><div class="ctile-name">Third Network</div><div class="ctile-sub">Media Network</div></div>
-    <div class="ctile"><div class="ctile-name">Go Zero</div><div class="ctile-sub">Ice Creams · Kiran Shah</div></div>
-    <div class="ctile"><div class="ctile-name">Lolzzz Gaming</div><div class="ctile-sub">Gaming · Creator</div></div>
-    <div class="ctile"><div class="ctile-name">Mike Rashid</div><div class="ctile-sub">Fitness · Creator</div></div>
-    <div class="ctile"><div class="ctile-name">Zoufry</div><div class="ctile-sub">Creator</div></div>
-    <div class="ctile"><div class="ctile-name">Craylyf Rohit</div><div class="ctile-sub">YouTube · Delhi</div></div>
-    <div class="ctile"><div class="ctile-name">Lasse</div><div class="ctile-sub">Creator</div></div>
-    <div class="ctile"><div class="ctile-name">KodeKloud</div><div class="ctile-sub">Tech Education</div></div>
-    <div class="ctile"><div class="ctile-name">Christopher Thompson</div><div class="ctile-sub">Creator · Coach</div></div>
-    <div class="ctile"><div class="ctile-name">Ashley Ratau</div><div class="ctile-sub">Creator</div></div>
-    <div class="ctile"><div class="ctile-name">Solicited Advice</div><div class="ctile-sub">Podcast</div></div>
-    <div class="ctile"><div class="ctile-name">Tharun Speaks</div><div class="ctile-sub">Podcast · Creator</div></div>
-  </div>
-</section>
 
 <!-- ══ TESTIMONIALS ══
      To switch this on: replace the quotes/names below with real ones, then delete this comment line and the closing "END TESTIMONIALS" line.
@@ -878,20 +985,6 @@ END TESTIMONIALS ══ -->
   </div>
 </section>
 
-<!-- ══ PROCESS ══ -->
-<section id="process">
-  <div class="lbl" style="color:#8a8478" data-n="—">Process</div>
-  <div class="proc-hl reveal">How I <em>work.</em></div>
-  <div class="psteps reveal">
-    <div class="ps"><span class="ps-n">01</span><div class="ps-t">Understand the goal.</div><div class="ps-d">What does success look like? A view? A sale? A subscriber? A feeling?</div></div>
-    <div class="ps"><span class="ps-n">02</span><div class="ps-t">Find the audience.</div><div class="ps-d">Who's watching? What do they believe? What do they need to feel to act?</div></div>
-    <div class="ps"><span class="ps-n">03</span><div class="ps-t">Build the hook.</div><div class="ps-d">First 3 seconds. Open loops, pattern interrupts, curiosity gaps. Engineered, not felt.</div></div>
-    <div class="ps"><span class="ps-n">04</span><div class="ps-t">Engineer retention.</div><div class="ps-d">Every cut is a decision. Every silence is intentional. Pacing is calculated.</div></div>
-    <div class="ps"><span class="ps-n">05</span><div class="ps-t">Iterate using data.</div><div class="ps-d">Read the retention graphs. Find drop-off points. Fix them. Never stop.</div></div>
-    <div class="ps"><span class="ps-n">06</span><div class="ps-t">Measure outcomes.</div><div class="ps-d">Work is finished when the result is confirmed. That's the real brief.</div></div>
-  </div>
-</section>
-
 <!-- ══ CTA ══ -->
 <section id="cta">
   <div class="cta-bg-text">Contact</div>
@@ -909,6 +1002,11 @@ END TESTIMONIALS ══ -->
         nihalpareek2005@gmail.com
         <span class="copy-hint">click to copy</span>
       </span>
+    </div>
+    <div class="cta-steps" id="cst">
+      <div class="cta-step"><b>01</b>Message me on WhatsApp or email with your channel or brand.</div>
+      <div class="cta-step"><b>02</b>We talk about your goals, audience and timeline on a short call.</div>
+      <div class="cta-step"><b>03</b>I start editing, and we improve every video using the data.</div>
     </div>
   </div>
 </section>
@@ -1056,10 +1154,14 @@ burger.addEventListener('click',()=>setMenu(true));
 document.getElementById('mmclose').addEventListener('click',()=>setMenu(false));
 mm.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
 
-/* NAV SCROLL */
-window.addEventListener('scroll',()=>{
+/* NAV SCROLL + FLOATING WHATSAPP (shows after the hero, hides at the contact section) */
+const waf=document.getElementById('wa-float'),ctaSec=document.getElementById('cta');
+function onScroll(){
   document.getElementById('nav').classList.toggle('scrolled',scrollY>60);
-},{passive:true});
+  const pastHero=scrollY>innerHeight*.7, atCta=ctaSec.getBoundingClientRect().top<innerHeight*.6;
+  waf.classList.toggle('show',pastHero&&!atCta);
+}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();
 
 /* SCROLL REVEAL */
 const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('on')}),{threshold:.08});
@@ -1079,7 +1181,7 @@ document.querySelectorAll('.rc').forEach(el=>bobs.observe(el));
 const cobs=new IntersectionObserver(es=>{
   es.forEach(e=>{
     if(e.isIntersecting){
-      ['cq','cs','cr','ce'].forEach(id=>document.getElementById(id).classList.add('on'));
+      ['cq','cs','cr','ce','cst'].forEach(id=>document.getElementById(id).classList.add('on'));
     }
   });
 },{threshold:.15});
