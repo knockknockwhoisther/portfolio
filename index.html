@@ -3,22 +3,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Nihal Pareek — Video Editor</title>
-<meta name="description" content="Nihal Pareek — video editor and creative director from India. Retention-focused edits for brands and creators like Flipkart, Bombay Shaving Co. and SUGAR Cosmetics. 2.3M-view peak, 5–10× view growth.">
+<title>Nihal Pareek — Creative Director</title>
+<meta name="description" content="Nihal Pareek — Creative Director from India. I build video IPs, shows and brand launches for founders, VCs and brands (Lightspeed, 3one4 Capital, Bombay Shaving Co.), plus an AI-powered system that turns raw footage into a publish-ready podcast in a day.">
 <meta name="theme-color" content="#080807">
 <link rel="canonical" href="https://nihalpareek.pages.dev/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23080807'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-style='italic' font-size='34' fill='%23f0ece3' text-anchor='middle'%3ENP%3C/text%3E%3C/svg%3E">
 <!-- Link previews (WhatsApp, LinkedIn, Instagram, X) -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://nihalpareek.pages.dev/">
-<meta property="og:title" content="Nihal Pareek — Video Editor & Creative Director">
-<meta property="og:description" content="I don't just cut footage. I engineer attention and turn content into measurable outcomes. 2.3M-view peak · Flipkart · Bombay Shaving Co. · SUGAR.">
+<meta property="og:title" content="Nihal Pareek — Creative Director">
+<meta property="og:description" content="Video IPs, shows and brand launches for founders, VCs and brands — concept to final cut. Barbershop with Shantanu S5 · The Investment Memo (Lightspeed SEA) · Founder Mode (3one4 Capital).">
 <meta property="og:image" content="https://nihalpareek.pages.dev/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Nihal Pareek — Video Editor & Creative Director">
-<meta name="twitter:description" content="Retention-focused editing for brands and creators. 2.3M-view peak, 5–10× view growth.">
+<meta name="twitter:title" content="Nihal Pareek — Creative Director">
+<meta name="twitter:description" content="Video IPs, shows and brand launches for founders, VCs and brands — plus a 1-day AI-powered podcast system.">
 <meta name="twitter:image" content="https://nihalpareek.pages.dev/og-image.jpg">
 <link rel="preconnect" href="https://i.ytimg.com">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -613,6 +613,46 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
 #wa-float svg{width:22px;height:22px;fill:#052e16}
 #wa-float:hover{background:#2ee66f}
 
+/* ── SHOWS & IPs ── */
+#shows{padding:120px 5vw;border-top:1px solid var(--line)}
+.sec-top{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;margin-bottom:48px}
+.sec-top h2{font-family:var(--serif);font-weight:300;font-size:clamp(32px,4.5vw,64px);line-height:1;color:var(--white)}
+.sec-top h2 em{font-style:italic;color:var(--dim)}
+.sec-top p{font-size:15px;line-height:1.7;color:var(--dim);max-width:440px}
+.own{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:40px}
+.own span{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--white);border:1px solid rgba(240,236,227,.2);padding:8px 13px;border-radius:999px}
+.own span.arrow{border:none;padding:8px 2px;color:var(--dim)}
+.ip-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.ip{background:var(--black);padding:40px 36px 34px;display:flex;flex-direction:column;gap:14px;min-height:300px;position:relative;overflow:hidden;transition:background .25s}
+.ip:hover{background:#100f0c}
+.ip::after{content:'';position:absolute;right:-80px;top:-80px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(240,236,227,.06),transparent 70%);pointer-events:none}
+.ip-top{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:40px}
+.ip-top img{height:var(--h,28px);width:auto;filter:brightness(0) invert(1);opacity:.85}
+.ip-tag{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--black);background:var(--white);padding:5px 10px}
+.ip-t{font-family:var(--serif);font-weight:300;font-size:clamp(30px,3.2vw,48px);line-height:1;color:var(--white);margin-top:auto}
+.ip-t em{color:var(--dim)}
+.ip-c{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
+.ip-d{font-size:14.5px;line-height:1.7;color:rgba(240,236,227,.72);max-width:46ch}
+.ip-roles{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.ip-roles span{font-family:var(--mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);border:1px solid rgba(240,236,227,.12);padding:3px 9px}
+
+/* standard (lining) figures so '1' never reads as 'I' */
+.hp-n,.sys-big,.rc-n-v,.rc-t,.ip-t,.lb-stat,.res-hl{font-variant-numeric:lining-nums;font-feature-settings:'lnum' 1}
+
+/* ── 1-DAY SYSTEM ── */
+#system{padding:120px 5vw;background:#0c0b09;border-top:1px solid var(--line)}
+.sys-wrap{display:grid;grid-template-columns:.9fr 1.6fr;gap:70px;align-items:start}
+.sys-big{font-family:var(--serif);font-weight:300;font-size:clamp(90px,12vw,180px);line-height:.85;color:var(--white);letter-spacing:-.03em}
+.sys-big em{display:block;font-size:.32em;letter-spacing:0;color:var(--dim);margin-top:14px;line-height:1.1}
+.sys-copy{font-size:15px;line-height:1.75;color:var(--dim);margin-top:28px;max-width:40ch}
+.sys-copy strong{color:var(--white);font-weight:400}
+.sys-steps{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);counter-reset:st}
+.sys-step{background:#0c0b09;padding:24px 26px;display:grid;grid-template-columns:56px 1fr;gap:6px 18px;align-items:baseline}
+.sys-step b{grid-row:span 2;font-family:var(--mono);font-size:11px;letter-spacing:.18em;font-weight:400;color:var(--dim)}
+.sys-step .st{font-family:var(--serif);font-size:clamp(20px,1.9vw,26px);color:var(--white);line-height:1.15}
+.sys-step .sd{font-size:14px;line-height:1.65;color:var(--dim)}
+.sys-step.ai .st::after{content:'AI';font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:#052e16;background:#4ade80;padding:3px 7px;margin-left:10px;vertical-align:middle;border-radius:3px}
+
 /* ── RESPONSIVE ── */
 @media(max-width:900px){
   .nav-avail,.nav-links{display:none}
@@ -620,6 +660,10 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
   .nav-cta{display:none}
   .hero-proof{grid-template-columns:repeat(2,auto);gap:22px 34px}
   .svc-grid{grid-template-columns:1fr}
+  .ip-grid{grid-template-columns:1fr}
+  .ip{padding:32px 24px 28px;min-height:0}
+  .sys-wrap{grid-template-columns:1fr;gap:40px}
+  .sys-step{grid-template-columns:40px 1fr;padding:20px}
   .clients-sub{margin:-28px 0 36px}
   #wa-float span{display:none}
   #wa-float{padding:14px}
@@ -657,10 +701,11 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
 <nav id="nav">
   <a href="#hero" class="nav-logo">Nihal Pareek</a>
   <ul class="nav-links">
+    <li><a href="#shows">Shows</a></li>
+    <li><a href="#system">1-Day System</a></li>
     <li><a href="#results">Results</a></li>
     <li><a href="#work">Work</a></li>
     <li><a href="#services">Services</a></li>
-    <li><a href="#clients">Clients</a></li>
     <li><a href="#journey">Journey</a></li>
   </ul>
   <div class="nav-r">
@@ -671,10 +716,11 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
 
 <div id="mmenu" role="dialog" aria-label="Menu">
   <button class="nav-burger mm-close" id="mmclose">Close</button>
+  <a href="#shows">Shows</a>
+  <a href="#system">1-Day System</a>
   <a href="#results">Results</a>
   <a href="#work">Work</a>
   <a href="#services">Services</a>
-  <a href="#clients">Clients</a>
   <a href="#journey">Journey</a>
   <a href="#cta"><em>Contact</em></a>
   <div class="mm-foot">
@@ -691,7 +737,7 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
   </div>
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    <div class="hero-eyebrow">Video Editor &amp; Creative Director — India</div>
+    <div class="hero-eyebrow">Creative Director — Video IPs, Launches &amp; Production — India</div>
     <h1 class="hero-h1">
       <span class="line"><span>Nihal</span></span>
       <span class="line"><span>Pareek.</span></span>
@@ -699,20 +745,20 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
     <div class="hero-meta">
       <div>
         <p class="hero-desc">
-          I don't just cut footage.<br>
-          I <strong>engineer attention</strong>, build audience psychology into every frame,
-          and turn content into <strong>measurable outcomes.</strong>
+          I build <strong>shows, launches and content systems</strong> for founders, VCs and brands —
+          from concept, set and branding to the final cut and distribution.
+          Plus an <strong>AI-powered pipeline</strong> that turns raw footage into a publish-ready podcast <strong>in a day.</strong>
         </p>
         <div class="hero-ctas">
           <a class="ca pri" href="https://wa.me/917850044915?text=Hi%20Nihal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20book%20a%20call%20about%20a%20video%20project." target="_blank" rel="noopener">Book a call ↗</a>
-          <a class="ca" href="#results">See the results ↓</a>
+          <a class="ca" href="#shows">See the shows ↓</a>
         </div>
       </div>
       <div class="hero-proof">
         <div><div class="hp-n">2.3M</div><div class="hp-l">Peak views on one reel</div></div>
         <div><div class="hp-n">5–10×</div><div class="hp-l">View growth on podcast reels</div></div>
-        <div><div class="hp-n">25</div><div class="hp-l">Brands &amp; creators served</div></div>
-        <div><div class="hp-n">7 yrs</div><div class="hp-l">Editing since 2019</div></div>
+        <div><div class="hp-n">1 day</div><div class="hp-l">Raw files to publish-ready podcast</div></div>
+        <div><div class="hp-n">25</div><div class="hp-l">Brands, VCs &amp; creators</div></div>
       </div>
     </div>
   </div>
@@ -721,23 +767,23 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
 <!-- ══ CLIENTS ══ -->
 <section id="clients">
   <div class="lbl" data-n="—">Clients</div>
-  <h2 class="clients-hl reveal">Trusted by brands <em>&amp; creators.</em></h2>
-  <p class="clients-sub reveal">From household Indian brands and top venture capital firms to creators with hundreds of thousands of subscribers.</p>
+  <h2 class="clients-hl reveal">Trusted by founders, VCs <em>&amp; brands.</em></h2>
+  <p class="clients-sub reveal">From top venture capital firms and household Indian brands to creators with hundreds of thousands of subscribers.</p>
   <div class="cwall reveal">
     <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/flipkart.png" alt="Flipkart" style="--h:30px" loading="lazy"></div><div class="ctile-sub">E-Commerce</div></div>
     <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/urban-company.png" alt="Urban Company" style="--h:34px" loading="lazy"></div><div class="ctile-sub">Home Services</div></div>
-    <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/lightspeed.svg" alt="Lightspeed" style="--h:22px" loading="lazy"></div><div class="ctile-sub">Venture Capital</div></div>
+    <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/lightspeed.svg" alt="Lightspeed" style="--h:22px" loading="lazy"></div><div class="ctile-sub">VC · The Investment Memo</div></div>
     <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/elevation-capital.svg" alt="Elevation Capital" style="--h:28px" loading="lazy"></div><div class="ctile-sub">Venture Capital</div></div>
     <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/sugar.png" alt="SUGAR Cosmetics" style="--h:30px" loading="lazy"></div><div class="ctile-sub">Beauty · Vineeta Singh</div></div>
-    <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/bombay-shaving-co.png" alt="Bombay Shaving Co." style="--h:44px" loading="lazy"></div><div class="ctile-sub">Grooming · D2C</div></div>
-    <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/3one4-capital.svg" alt="" style="--h:30px" loading="lazy"><div class="ctile-name">3one4 Capital</div></div><div class="ctile-sub">Venture Capital</div></div>
+    <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/bombay-shaving-co.png" alt="Bombay Shaving Co." style="--h:44px" loading="lazy"></div><div class="ctile-sub">D2C · Barbershop with Shantanu</div></div>
+    <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/3one4-capital.svg" alt="" style="--h:30px" loading="lazy"><div class="ctile-name">3one4 Capital</div></div><div class="ctile-sub">VC · Founder Mode</div></div>
     <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/rukam-capital.png" alt="Rukam Capital" style="--h:44px" loading="lazy"></div><div class="ctile-sub">Consumer VC</div></div>
     <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/pravega.svg" alt="Pravega Ventures" style="--h:30px" loading="lazy"></div><div class="ctile-sub">Venture Capital</div></div>
     <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/creator-growth-group.png" alt="" style="--h:22px" loading="lazy"><div class="ctile-name">Creator Growth Group</div></div><div class="ctile-sub">Creator Fund · USA</div></div>
     <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/kodekloud.svg" alt="KodeKloud" style="--h:34px" loading="lazy"></div><div class="ctile-sub">Tech Education</div></div>
     <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/go-zero.png" alt="Go Zero" style="--h:26px" loading="lazy"></div><div class="ctile-sub">Ice Creams · Kiran Shah</div></div>
     <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/100-days.png" alt="100 Days" style="--h:30px" loading="lazy"></div><div class="ctile-sub">Digital Commerce Agency</div></div>
-    <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/dailyre.png" alt="" style="--h:28px" loading="lazy"><div class="ctile-name">DailyRe</div></div><div class="ctile-sub">Recovery · D2C</div></div>
+    <div class="ctile"><div class="ctile-mark"><img class="logo" src="logos/dailyre.png" alt="" style="--h:28px" loading="lazy"><div class="ctile-name">DailyRe</div></div><div class="ctile-sub">D2C · Brand launch</div></div>
     <div class="ctile"><div class="ctile-mark"><img class="ava" src="logos/tharun-speaks.jpg" alt="" loading="lazy"><div class="ctile-name">Tharun Speaks</div></div><div class="ctile-sub">Podcast · Creator</div></div>
     <div class="ctile"><div class="ctile-mark"><img class="ava" src="logos/lolzzz-gaming.jpg" alt="" loading="lazy"><div class="ctile-name">Lolzzz Gaming</div></div><div class="ctile-sub">Gaming · Creator</div></div>
     <div class="ctile"><div class="ctile-mark"><img class="ava" src="logos/craylyf-rohit.jpg" alt="" loading="lazy"><div class="ctile-name">Craylyf Rohit</div></div><div class="ctile-sub">YouTube · Delhi</div></div>
@@ -749,6 +795,70 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
     <div class="ctile"><div class="ctile-mark"><span class="mono">C</span><div class="ctile-name">Christopher Thompson</div></div><div class="ctile-sub">Creator · Coach</div></div>
     <div class="ctile"><div class="ctile-mark"><span class="mono">A</span><div class="ctile-name">Ashley Ratau</div></div><div class="ctile-sub">Creator</div></div>
     <div class="ctile"><div class="ctile-mark"><span class="mono">L</span><div class="ctile-name">Lasse</div></div><div class="ctile-sub">Creator</div></div>
+  </div>
+</section>
+
+<!-- ══ SHOWS & IPs ══ -->
+<section id="shows">
+  <div class="lbl" data-n="—">Shows &amp; IPs</div>
+  <div class="sec-top reveal">
+    <h2>Shows and launches <em>I've built.</em></h2>
+    <p>Video IPs for founders, VCs and brands — I own them end to end, so you get one person accountable from the first idea to the final cut.</p>
+  </div>
+  <div class="own reveal"><span>Concept & format</span><span class="arrow">→</span><span>Moodboards & set design</span><span class="arrow">→</span><span>Branding</span><span class="arrow">→</span><span>Client onboarding</span><span class="arrow">→</span><span>Production</span><span class="arrow">→</span><span>Post-production</span><span class="arrow">→</span><span>Distribution</span></div>
+  <div class="ip-grid reveal">
+    <div class="ip">
+      <div class="ip-top"><img src="logos/bombay-shaving-co.png" alt="Bombay Shaving Co." style="--h:40px"><span class="ip-tag">Season 5</span></div>
+      <div class="ip-t">Barbershop <em>with Shantanu</em></div>
+      <div class="ip-c">Bombay Shaving Company · Founder-led show</div>
+      <div class="ip-d">Season 5 of the Bombay Shaving Company founder's show — plus numerous other IPs launched under the brand.</div>
+      <div class="ip-roles"><span>Concept &amp; format</span><span>Set design</span><span>Branding</span><span>Production</span><span>Post</span><span>Distribution</span></div>
+    </div>
+    <div class="ip">
+      <div class="ip-top"><img src="logos/lightspeed.svg" alt="Lightspeed" style="--h:24px"><span class="ip-tag">VC IP</span></div>
+      <div class="ip-t">The Investment <em>Memo</em></div>
+      <div class="ip-c">Lightspeed Southeast Asia</div>
+      <div class="ip-d">A video IP for one of the world's leading venture capital firms, built for its Southeast Asia team.</div>
+      <div class="ip-roles"><span>Concept &amp; format</span><span>Set design</span><span>Branding</span><span>Production</span><span>Post</span><span>Distribution</span></div>
+    </div>
+    <div class="ip">
+      <div class="ip-top"><img src="logos/3one4-capital.svg" alt="3one4 Capital" style="--h:34px"><span class="ip-tag">VC IP</span></div>
+      <div class="ip-t">Founder <em>Mode</em></div>
+      <div class="ip-c">3one4 Capital</div>
+      <div class="ip-d">A founder-focused video IP for 3one4 Capital, one of India's leading early-stage venture funds.</div>
+      <div class="ip-roles"><span>Concept &amp; format</span><span>Set design</span><span>Branding</span><span>Production</span><span>Post</span><span>Distribution</span></div>
+    </div>
+    <div class="ip">
+      <div class="ip-top"><img src="logos/dailyre.png" alt="DailyRe" style="--h:34px"><span class="ip-tag">Brand launch</span></div>
+      <div class="ip-t">DailyRe <em>launch</em></div>
+      <div class="ip-c">rE · Recovery &amp; wellness D2C</div>
+      <div class="ip-d">Launch content for a new D2C recovery brand — taking it from zero to a brand people recognise.</div>
+      <div class="ip-roles"><span>Concept</span><span>Branding</span><span>Production</span><span>Post</span><span>Launch content</span></div>
+    </div>
+  </div>
+  <div class="mid-cta reveal">
+    <h3>Planning a show or a launch? <em>Let's build it.</em></h3>
+    <a class="ca pri" href="https://wa.me/917850044915?text=Hi%20Nihal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20book%20a%20call%20about%20a%20video%20project." target="_blank" rel="noopener">Book a call ↗</a>
+  </div>
+</section>
+
+<!-- ══ 1-DAY SYSTEM ══ -->
+<section id="system">
+  <div class="lbl" data-n="—">The 1-day system</div>
+  <div class="sys-wrap">
+    <div class="reveal">
+      <div class="sys-big">1 day.<em>Raw files in. Publish-ready podcast out.</em></div>
+      <p class="sys-copy">An <strong>AI-powered production system</strong> I created and sold as Production Lead at YOSO Media. It takes raw podcast footage and turns it into a <strong>publish-ready episode and reels in a single day</strong> — without losing the editorial judgement that makes clips travel.</p>
+      <div class="hero-ctas"><a class="ca pri" href="https://wa.me/917850044915?text=Hi%20Nihal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20book%20a%20call%20about%20a%20video%20project." target="_blank" rel="noopener">Get this for your podcast ↗</a></div>
+    </div>
+    <div class="sys-steps reveal">
+      <div class="sys-step"><b>01</b><div class="st">Raw files in</div><div class="sd">Multi-cam footage and audio straight from the shoot.</div></div>
+      <div class="sys-step ai"><b>02</b><div class="st">Finds the best moments</div><div class="sd">Transcribes the episode and surfaces the strongest moments for reels.</div></div>
+      <div class="sys-step ai"><b>03</b><div class="st">Speeds up the edit</div><div class="sd">Rough cuts, captions, resizing and formatting done automatically.</div></div>
+      <div class="sys-step"><b>04</b><div class="st">Creative pass</div><div class="sd">Hooks, pacing and story — the editorial calls that make people watch.</div></div>
+      <div class="sys-step ai"><b>05</b><div class="st">Review &amp; delivery</div><div class="sd">Briefs, approvals and hand-offs run on automated workflows.</div></div>
+      <div class="sys-step"><b>→</b><div class="st">Publish-ready, same day</div><div class="sd">Full episode plus reels, ready to post.</div></div>
+    </div>
   </div>
 </section>
 
@@ -891,15 +1001,15 @@ footer span{font-family:var(--mono);font-size:10px;letter-spacing:.12em;color:va
   <div class="lbl" data-n="—">Services</div>
   <div class="svc-top reveal">
     <h2>What I can do <em>for you.</em></h2>
-    <p>For brands, D2C companies, podcasts and creators who want videos that get watched, shared and acted on.</p>
+    <p>For founders, VCs, D2C brands and creators who want content that builds a brand — not just views.</p>
   </div>
   <div class="svc-grid reveal">
-    <div class="svc"><div class="svc-n">01</div><div class="svc-t">Short-form reels & Shorts</div><div class="svc-d">Hooks in the first second, pattern interrupts every few seconds and captions built for silent scrolling.</div><div class="svc-p">Reels: 25K → 65K avg, 2.3M peak</div></div>
-    <div class="svc"><div class="svc-n">02</div><div class="svc-t">Podcast clips & teasers</div><div class="svc-d">I find the moments worth sharing inside long conversations and cut them so they travel.</div><div class="svc-p">Teasers: 15K → 100K+ avg</div></div>
-    <div class="svc"><div class="svc-n">03</div><div class="svc-t">YouTube long-form</div><div class="svc-d">Restructured openings, tighter pacing and real story tension that keep people watching to the end.</div><div class="svc-p">YouTube editor for Craylyf Rohit</div></div>
-    <div class="svc"><div class="svc-n">04</div><div class="svc-t">Brand films & launches</div><div class="svc-d">Ad creatives and launch edits that look as premium as the brand wants to feel.</div><div class="svc-p">Bombay Shaving Co. · SUGAR · Flipkart</div></div>
-    <div class="svc"><div class="svc-n">05</div><div class="svc-t">Motion graphics & logo animation</div><div class="svc-d">Logo reveals, kinetic type and 3D motion, from years working as an animator and 3D designer.</div><div class="svc-p">3D designer &amp; animator background</div></div>
-    <div class="svc"><div class="svc-n">06</div><div class="svc-t">Content strategy & creative direction</div><div class="svc-d">Ideation and testing systems, so every video has a clear goal before the edit even starts.</div><div class="svc-p">Ex-Creative Director, Creator Growth Group</div></div>
+    <div class="svc"><div class="svc-n">01</div><div class="svc-t">Video IPs &amp; shows</div><div class="svc-d">Founder-led shows and podcasts built from scratch: concept, format, set design, branding, production, post and distribution.</div><div class="svc-p">Barbershop with Shantanu S5 · The Investment Memo · Founder Mode</div></div>
+    <div class="svc"><div class="svc-n">02</div><div class="svc-t">Brand launches</div><div class="svc-d">Launch campaigns and films that make a new brand look as premium as it wants to feel — with motion graphics and logo animation.</div><div class="svc-p">DailyRe launch · Bombay Shaving Co. · SUGAR</div></div>
+    <div class="svc"><div class="svc-n">03</div><div class="svc-t">1-day podcast production</div><div class="svc-d">My AI-powered pipeline: raw footage to a publish-ready episode plus reels, in a day.</div><div class="svc-p">Built &amp; sold at YOSO Media</div></div>
+    <div class="svc"><div class="svc-n">04</div><div class="svc-t">Reels, Shorts &amp; podcast clips</div><div class="svc-d">Hooks in the first second, pattern interrupts and captions built for silent scrolling.</div><div class="svc-p">Teasers 15K → 100K+ avg · 2.3M peak</div></div>
+    <div class="svc"><div class="svc-n">05</div><div class="svc-t">YouTube long-form</div><div class="svc-d">Restructured openings, tighter pacing and real story tension that keep people watching.</div><div class="svc-p">YouTube editor for Craylyf Rohit</div></div>
+    <div class="svc"><div class="svc-n">06</div><div class="svc-t">Creative direction &amp; strategy</div><div class="svc-d">Content systems, ideation and testing, so every video has a clear goal before the edit starts.</div><div class="svc-p">Ex-Creative Director, Creator Growth Group</div></div>
   </div>
   <div class="mid-cta reveal">
     <h3>Not sure what you need? <em>Tell me about your channel.</em></h3>
@@ -990,7 +1100,7 @@ END TESTIMONIALS ══ -->
       <div class="ji major"><div class="ji-yr">Apr 2024 – Jun 2025</div><div class="ji-t">Creator Growth Group — Creative Director.</div><div class="ji-b">Led creative direction for a US-based creator company. Built content strategy systems from scratch.</div><div class="ji-tags"><span class="ji-tag">Creative Direction</span><span class="ji-tag">Content Strategy</span><span class="ji-tag">US Market</span></div></div>
       <div class="ji"><div class="ji-yr">Sep – Dec 2024</div><div class="ji-t">Craylyf Rohit — YouTube Editor.</div><div class="ji-b">Applied retention engineering and hook architecture to long-form content for a prominent Delhi creator.</div><div class="ji-tags"><span class="ji-tag">YouTube Strategy</span><span class="ji-tag">Retention</span></div></div>
       <div class="ji"><div class="ji-yr">Oct 2025 – Jan 2026</div><div class="ji-t">Indian Video School — Mentor.</div><div class="ji-b">Mentored 400+ students in editing, content creation, and social media growth systems.</div><div class="ji-tags"><span class="ji-tag">Mentorship</span><span class="ji-tag">400+ Students</span></div></div>
-      <div class="ji major"><div class="ji-yr">Nov 2025 – Nov 2026</div><div class="ji-t">YOSO Media — Senior Video Editor.</div><div class="ji-b">Led content for Bombay Shaving Company at YOSO Media. Worked at the intersection of creative execution and content strategy, building content systems that gained views and drove business results.</div><div class="ji-tags"><span class="ji-tag">Senior Editing</span><span class="ji-tag">Content Systems</span><span class="ji-tag">Strategy</span></div></div>
+      <div class="ji major"><div class="ji-yr">Nov 2025 – Nov 2026</div><div class="ji-t">YOSO Media — Production Lead.</div><div class="ji-b">Led production of brand IPs including Barbershop with Shantanu Season 5 for Bombay Shaving Company. Created and sold a 1-day delivery podcast &amp; reels system powered by AI automation.</div><div class="ji-tags"><span class="ji-tag">Production Lead</span><span class="ji-tag">Brand IPs</span><span class="ji-tag">AI Automation</span></div></div>
     </div>
   </div>
 </section>
@@ -999,8 +1109,8 @@ END TESTIMONIALS ══ -->
 <section id="cta">
   <div class="cta-bg-text">Contact</div>
   <div class="cta-content">
-    <h2 class="cta-q" id="cq">Looking for<br>an editor?</h2>
-    <p class="cta-sub" id="cs">Or someone who understands<br>why content succeeds.</p>
+    <h2 class="cta-q" id="cq">Got a show<br>in mind?</h2>
+    <p class="cta-sub" id="cs">A launch, a podcast, or a channel<br>that needs a creative director?</p>
     <div class="cta-row" id="cr">
       <a href="https://wa.me/917850044915?text=Hi%20Nihal%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20book%20a%20call%20about%20a%20video%20project." target="_blank" rel="noopener" class="ca pri">Book a Call (WhatsApp) ↗</a>
       <a href="mailto:nihalpareek2005@gmail.com" class="ca">Email</a>
@@ -1022,7 +1132,7 @@ END TESTIMONIALS ══ -->
 </section>
 
 <footer>
-  <span>Nihal Pareek — Video Editor & Creative Director</span>
+  <span>Nihal Pareek — Creative Director</span>
   <span>India</span>
   <span>nihalpareek2005@gmail.com</span>
   <span>+91 7850044915</span>
